@@ -1,0 +1,38 @@
+[
+    {
+        "country": "🇲🇬 Madagascar",
+        "description": "Madagascar has a small area of trekker coverage in the middle of the country that's fairly common on the Geoguessr \"World\" map."
+    },
+    {
+        "country": "🇲🇨 Monaco",
+        "description": "Monaco, the second smallest country in the world, also has Geoguessr coverage. The city has tons of yachts, expensive buildings, as well as the distinctive harbor in the center and mountains in the background."
+    },
+    {
+        "country": "🇭🇰 Hong Kong",
+        "description": "Hong Kong is easily recognizable due to its many skyscrapers along the large bay of water, combined with its many Chinese language signs."
+    },
+    {
+        "country": "🇫🇮 Finland",
+        "description": "When you see a dirt or gravel road in a Nordic country without other meaningful clues, Finland typically is the best option."
+    },
+    {
+        "country": "🇮🇳 India",
+        "description": "India's Street View footage was taken by an unofficial camera. It therefore appears different from all the standard generation imagery. The Indian camera is of low-quality, unique and easily recognisable. Everything appears slightly 'foggy'."
+    },
+    {
+        "country": "🇳🇬 Nigeria",
+        "description": "Most of the time in the older Nigerian coverage, a white police car will be following you."
+    },
+    {
+        "country": "🇨🇷 Costa Rica",
+        "description": "Street View coverage in Costa Rica is limited to footpaths as it was captured by a person walking around and not a car. A big clue in identifying Costa Rica is that you won't be able to leave the footpath."
+    },
+    {
+        "country": "🇦🇱 Albania",
+        "description": "In Albania, when panning upwards in the sky, rifts are often visible."
+    },
+    {
+        "country": "🇲🇪 Montenegro",
+        "description": "In Montenegro, when panning upwards in the sky, rifts are often visible."
+    }
+]

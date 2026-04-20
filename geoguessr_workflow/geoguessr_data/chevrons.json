@@ -1,0 +1,30 @@
+[
+    {
+        "country": "🇹🇷 Turkey",
+        "description": "Turkey has these fairly unique red and white road arrows indicating corners."
+    },
+    {
+        "country": "🇧🇷 Brazil",
+        "description": "Brazil uses yellow-on-black chevrons."
+    },
+    {
+        "country": "🇳🇿 New Zealand",
+        "description": "Chevrons in New Zealand are black-on-white colored with a black outline."
+    },
+    {
+        "country": "🇸🇪 Sweden",
+        "description": "Swedish chevrons use yellow and blue colors, making them distinctive in the Nordics."
+    },
+    {
+        "country": "🇦🇷 Argentina",
+        "description": "Argentina mostly uses red-on-white chevrons. This is unique in South America."
+    },
+    {
+        "country": "🇪🇪 Estonia",
+        "description": "In Estonia, chevrons have red background with white arrows."
+    },
+    {
+        "country": "🇦🇺 Australia",
+        "description": "Australia uses black-on-yellow chevrons without a border around them. White-on-black chevrons also exist."
+    }
+]
